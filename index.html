@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkillCraft Technology</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+ 
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+ 
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">SkillCraft</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#services" class="nav-link" data-section="services">Services</a></li>
+        <li><a href="#portfolio" class="nav-link" data-section="portfolio">Portfolio</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+ 
+  <!-- ===================== SECTION 1: HERO (Nature/Waterfall Photo) ===================== -->
+  <section class="section hero-section" id="home" data-page="01">
+ 
+    <!-- Real waterfall photo background -->
+    <div class="waterfall-photo-bg">
+      <img src="waterfall.png" alt="Waterfall" class="waterfall-photo" />
+      <!-- Animated water flow overlay -->
+      <canvas id="waterFlowCanvas"></canvas>
+      <!-- Dark gradient overlay for text readability -->
+      <div class="photo-overlay"></div>
+    </div>
+ 
+    <div class="falling-leaves" id="fallingLeaves"></div>
+    <div class="mist-layer"></div>
+ 
+    <div class="hero-content">
+      <div class="hero-badge">🌿 Web Development & Design Agency</div>
+      <h1 class="hero-title">
+        Craft Your<br/>
+        <span class="title-highlight">Digital Future</span>
+      </h1>
+      <p class="hero-subtitle">
+        We build immersive technology solutions rooted in creativity, precision, and innovation.
+      </p>
+      <div class="hero-cta">
+        <a href="#services" class="btn btn-primary">Explore Services</a>
+        <a href="#portfolio" class="btn btn-outline">View Work</a>
+      </div>
+    </div>
+ 
+    <div class="page-number">01 / 05</div>
+  </section>
+ 
+  <!-- ===================== SECTION 2: ABOUT (Pink-Violet) ===================== -->
+  <section class="section about-section" id="about" data-page="02">
+    <div class="section-bg-orbs">
+      <div class="orb orb-pink"></div>
+      <div class="orb orb-violet"></div>
+    </div>
+    <div class="container">
+      <div class="section-label">About Us</div>
+      <h2 class="section-title">Who We <span class="gradient-text">Are</span></h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="about-lead">
+            SkillCraft Technology is a forward-thinking digital agency specialising in cutting-edge web development, design, and technology consulting.
+          </p>
+          <p class="about-body">
+            Founded by passionate technologists, we combine craft-level precision with innovative thinking to deliver solutions that truly resonate. Our team thrives on challenges that push boundaries.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">120+</span>
+              <span class="stat-label">Projects Delivered</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">45+</span>
+              <span class="stat-label">Happy Clients</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">5★</span>
+              <span class="stat-label">Average Rating</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="about-card">
+            <div class="card-icon">🎯</div>
+            <h3>Our Mission</h3>
+            <p>To empower businesses with technology solutions that are beautiful, functional, and future-ready.</p>
+          </div>
+          <div class="about-card">
+            <div class="card-icon">🚀</div>
+            <h3>Our Vision</h3>
+            <p>Building the digital backbone of tomorrow's most innovative companies — one pixel at a time.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="page-number">02 / 05</div>
+  </section>
+ 
+  <!-- ===================== SECTION 3: SERVICES (Pink-Violet) ===================== -->
+  <section class="section services-section" id="services" data-page="03">
+    <div class="section-bg-orbs">
+      <div class="orb orb-rose"></div>
+      <div class="orb orb-purple"></div>
+    </div>
+    <div class="container">
+      <div class="section-label">What We Do</div>
+      <h2 class="section-title">Our <span class="gradient-text">Services</span></h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🌐</div>
+          <h3>Web Development</h3>
+          <p>Responsive, performant, and visually stunning web applications built with modern frameworks.</p>
+          <div class="service-tag">React · Next.js · Node</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">📱</div>
+          <h3>Mobile Apps</h3>
+          <p>Native and cross-platform mobile experiences that users love to open every single day.</p>
+          <div class="service-tag">Flutter · React Native</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🎨</div>
+          <h3>UI/UX Design</h3>
+          <p>Human-centred design that balances beauty and usability with pixel-perfect execution.</p>
+          <div class="service-tag">Figma · Framer · Adobe</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">☁️</div>
+          <h3>Cloud Solutions</h3>
+          <p>Scalable, secure cloud infrastructure and deployment pipelines for modern businesses.</p>
+          <div class="service-tag">AWS · GCP · Azure</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🤖</div>
+          <h3>AI Integration</h3>
+          <p>Embedding intelligent AI features into your products to automate and amplify outcomes.</p>
+          <div class="service-tag">LLMs · ML · Automation</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🔒</div>
+          <h3>Cybersecurity</h3>
+          <p>Robust security audits, penetration testing, and secure-by-design architecture reviews.</p>
+          <div class="service-tag">Pentest · Audit · Zero Trust</div>
+        </div>
+      </div>
+    </div>
+    <div class="page-number">03 / 05</div>
+  </section>
+ 
+  <!-- ===================== SECTION 4: PORTFOLIO (Pink-Violet) ===================== -->
+  <section class="section portfolio-section" id="portfolio" data-page="04">
+    <div class="section-bg-orbs">
+      <div class="orb orb-magenta"></div>
+      <div class="orb orb-indigo"></div>
+    </div>
+    <div class="container">
+      <div class="section-label">Our Work</div>
+      <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+      <div class="portfolio-grid">
+        <div class="portfolio-card">
+          <div class="portfolio-img">
+            <div class="portfolio-overlay">
+              <span class="portfolio-view">View Project →</span>
+            </div>
+            <div class="portfolio-placeholder p1">
+              <span>🛒</span>
+              <span class="p-title">ShopWave</span>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">E-Commerce</span>
+            <h3>ShopWave Platform</h3>
+            <p>A full-stack e-commerce platform with real-time inventory, AI recommendations, and seamless checkout.</p>
+          </div>
+        </div>
+        <div class="portfolio-card featured">
+          <div class="portfolio-img">
+            <div class="portfolio-overlay">
+              <span class="portfolio-view">View Project →</span>
+            </div>
+            <div class="portfolio-placeholder p2">
+              <span>📊</span>
+              <span class="p-title">DataPulse</span>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Analytics</span>
+            <h3>DataPulse Dashboard</h3>
+            <p>Real-time analytics dashboard processing 10M+ events daily with beautiful data visualisations.</p>
+          </div>
+        </div>
+        <div class="portfolio-card">
+          <div class="portfolio-img">
+            <div class="portfolio-overlay">
+              <span class="portfolio-view">View Project →</span>
+            </div>
+            <div class="portfolio-placeholder p3">
+              <span>🏥</span>
+              <span class="p-title">MediConnect</span>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">HealthTech</span>
+            <h3>MediConnect App</h3>
+            <p>Telemedicine platform connecting 50K+ patients with doctors via secure, HIPAA-compliant video calls.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="page-number">04 / 05</div>
+  </section>
+ 
+  <!-- ===================== SECTION 5: CONTACT (Pink-Violet) ===================== -->
+  <section class="section contact-section" id="contact" data-page="05">
+    <div class="section-bg-orbs">
+      <div class="orb orb-fuchsia"></div>
+      <div class="orb orb-deep-purple"></div>
+    </div>
+    <div class="container">
+      <div class="section-label">Get In Touch</div>
+      <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <strong>Location</strong>
+              <p>Hyderabad, Telangana, India</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📧</div>
+            <div>
+              <strong>Email</strong>
+              <p>hello@skillcraft.tech</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <strong>Phone</strong>
+              <p>+91 98765 43210</p>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="#" class="social-btn">LinkedIn</a>
+            <a href="#" class="social-btn">GitHub</a>
+            <a href="#" class="social-btn">Twitter</a>
+          </div>
+        </div>
+        <div class="contact-form-wrapper">
+          <div class="contact-form">
+            <div class="form-group">
+              <input type="text" class="form-input" placeholder="Your Name" />
+            </div>
+            <div class="form-group">
+              <input type="email" class="form-input" placeholder="Your Email" />
+            </div>
+            <div class="form-group">
+              <input type="text" class="form-input" placeholder="Subject" />
+            </div>
+            <div class="form-group">
+              <textarea class="form-input form-textarea" placeholder="Your Message"></textarea>
+            </div>
+            <button class="btn btn-send" type="button">Send Message ✦</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="page-number">05 / 05</div>
+  </section>
+ 
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 SkillCraft Technology · Internship Task 01 · Built with ❤️ & creativity</p>
+  </footer>
+ 
+  <script src="script.js"></script>
+</body>
+</html>
+ 
